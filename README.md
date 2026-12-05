@@ -1,16 +1,55 @@
-## Hi there 👋
 
-<!--
-**Gmoskal04/Gmoskal04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm [Your Name] 👋
 
-Here are some ideas to get you started:
+### Aspiring Business Analyst | Data Analyst | Data Science Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a graduate in Management Engineering interested in
+using data analytics and technology to solve business problems.
+
+My goal is to combine business knowledge with analytical
+skills to transform raw data into meaningful insights.
+
+## 🎯 Career Interests
+- Business Analytics
+- Data Analysis
+- Business Intelligence
+- Data Science
+- Process Optimization
+
+## 🛠️ Technical Skills
+
+| Category | Tools |
+|---|---|
+| Data Analysis | Excel, Python |
+| Databases | SQL |
+| Visualization | Power BI |
+| Statistics | Descriptive Statistics |
+| Programming | Python, Pandas |
+| Version Control | Git, GitHub |
+
+## 📊 Featured Projects
+
+### 1. Sales Performance Analysis
+- SQL data analysis
+- Revenue and profitability analysis
+- Business recommendations
+
+### 2. Business Intelligence Dashboard
+- Power BI dashboard
+- KPI tracking
+- Data visualization
+
+### 3. Customer Data Analysis
+- Python and Pandas
+- Exploratory Data Analysis
+- Statistical analysis
+
+## 📚 Currently Learning
+- Advanced SQL
+- Python for Data Analysis
+- Power BI
+- Statistics and Machine Learning
+
+## 📫 Contact
+- LinkedIn: [Your LinkedIn]
+- Email: [Your professional email]
