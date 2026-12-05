@@ -22,9 +22,9 @@ skills to transform raw data into meaningful insights.
 |---|---|
 | Data Analysis | Excel, Python |
 | Databases | SQL |
-| Visualization | Power BI |
+| Visualization | Power BI, Tableau |
 | Statistics | Descriptive Statistics |
-| Programming | Python, Pandas |
+| Programming | Python |
 | Version Control | Git, GitHub |
 
 ## 📊 Featured Projects
@@ -40,16 +40,12 @@ skills to transform raw data into meaningful insights.
 - Data visualization
 
 ### 3. Customer Data Analysis
-- Python and Pandas
+- Python
 - Exploratory Data Analysis
 - Statistical analysis
 
-## 📚 Currently Learning
-- Advanced SQL
-- Python for Data Analysis
-- Power BI
-- Statistics and Machine Learning
+
 
 ## 📫 Contact
-- LinkedIn: [Your LinkedIn]
-- Email: [Your professional email]
+- LinkedIn: www.linkedin.com/in/grzegorz-moskal-29057a3a9
+- Email: g.moskal04@gmail.com
